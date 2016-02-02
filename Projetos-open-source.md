@@ -28,3 +28,7 @@ Se tem algum que não está listado aqui, por favor nos mande via issues!
 * [poste-mais](https://github.com/LFeh/poste-mais)
 * [chessjs](https://github.com/chessjs/chess)
 * [piano-keyboard](https://github.com/LFeh/piano-keyboard)
+
+### @dancasttro 
+
+* [front-jobs](https://github.com/front-jobs/front-jobs.github.io)
