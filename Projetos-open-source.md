@@ -1,0 +1,23 @@
+# Projetos open-source que precisam de um help :)
+
+Como discutimos na issue https://github.com/frontendbr/forum/issues/5 criada pelo @diogomoretti, existem vários projetos open-source da comunidade que precisam de ajuda, tanto em documentação, resolução de issues, criação de gh-pages e implementação.
+
+Pensando nisso, listamos aqui alguns projetos que você pode colaborar.
+
+Se tem algum que não está listado aqui, por favor nos mande via issues!
+
+
+### @dleitee
+
+* [valid.js](https://github.com/dleitee/valid.js);
+
+
+### @woliveiras
+
+* [Vim para Noobs, ebook](https://github.com/woliveiras/vim-para-noobs) - Aceito dicas para o livro, revisões, etc.
+* [Pastel, Grunt boilerplate](https://github.com/woliveiras/pastel) - Possui minhas tarefas que eu usava no Grunt, mas migrei para o Gulp, então está parado.
+* [Kibe, um Front End Generator](https://github.com/woliveiras/kibe) - Yeoman na veia! Qualquer melhoria estamos juntos!
+* [WP-Workflow, Gulp e WordPress](https://github.com/woliveiras/wp-workflow) - Pra quem curte WP, estou começando um possível generator. :smile: 
+* [Meu blog é OPEN!](https://github.com/woliveiras/woliveiras.github.io) - Aceito sugestões de postagens e ajuda para melhoria do Blog via issues.
+* [Traduções, projeto do FEMUG-ABC](https://github.com/femug-abc/femug-abc/tree/master/projects/translations) - O Grupo se juntou para traduzir alguns artigos, quem puder colaborar com tradução ou mesmo com posts nas issues, estamos ae!
+
