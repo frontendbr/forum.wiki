@@ -32,3 +32,13 @@ Se tem algum que não está listado aqui, por favor nos mande via issues!
 ### @dancasttro 
 
 * [front-jobs](https://github.com/front-jobs/front-jobs.github.io)
+
+
+### @lazarofl
+
+* [angular-calendarium](https://github.com/lazarofl/angular-calendarium)
+
+
+### @raphaklaus
+
+* [chupa-cabra](https://github.com/raphaklaus/chupa-cabra)
