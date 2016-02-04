@@ -46,3 +46,9 @@ Se tem algum que não está listado aqui, por favor nos mande via issues!
 ### @ribeiroevandro
 
 * [Sass-Guide - tradução](http://pre-processadores.github.io/Sass-Guide)
+
+
+### @andersonweb
+
+* [Free time](https://github.com/free-time/)
+* [The Jekyll Way](https://github.com/thejekyllway)
