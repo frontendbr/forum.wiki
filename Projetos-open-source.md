@@ -42,3 +42,7 @@ Se tem algum que não está listado aqui, por favor nos mande via issues!
 ### @raphaklaus
 
 * [chupa-cabra](https://github.com/raphaklaus/chupa-cabra)
+
+### @ribeiroevandro
+
+* [Sass-Guide - tradução](http://pre-processadores.github.io/Sass-Guide)
