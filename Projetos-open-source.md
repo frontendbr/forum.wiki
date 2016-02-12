@@ -52,3 +52,7 @@ Se tem algum que não está listado aqui, por favor nos mande via issues!
 
 * [Free time](https://github.com/free-time/)
 * [The Jekyll Way](https://github.com/thejekyllway)
+
+### @gmasson
+
+* [kajado](https://github.com/kajado)
