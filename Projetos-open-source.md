@@ -64,4 +64,3 @@ Se tem algum que não está listado aqui, por favor nos mande via issues!
 * [jquery-svg-to-inline](https://github.com/tiagoporto/jquery-svg-to-inline)
 * [gerador validador cpf](https://github.com/tiagoporto/gerador-validador-cpf)
 * [redirect-to-app-stores](https://github.com/tiagoporto/redirect-to-app-stores)
-* [jquery-logo-downloadtip](https://github.com/tiagoporto/jquery-logo-downloadtip)
