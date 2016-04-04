@@ -91,3 +91,11 @@ Se tem algum que não está listado aqui, por favor nos mande via issues!
 * [jasmine-fixtures](https://github.com/darlanalves/jasmine-fixtures)
 * [wtfisthis](https://github.com/darlanalves/wtfisthis)
 * [android-browser](https://github.com/darlanalves/android-browser)
+
+### @tiagoporto 
+
+* [svg-music-logos](https://github.com/tiagoporto/svg-music-logos);
+
+### @raphaklaus
+
+* [fontwr](https://github.com/raphaklaus/fontwr);
